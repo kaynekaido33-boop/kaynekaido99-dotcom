@@ -43,7 +43,6 @@
 
 
 
-
 ## Connect with Me
 
 <a href="https://github.com/kaynekaido99-dotcom"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
